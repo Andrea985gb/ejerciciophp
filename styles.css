@@ -1,0 +1,178 @@
+/* ========================================= */
+/* ESTILOS GENERALES (Comunes a todos) */
+/* ========================================= */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0f2f5;
+    padding: 20px;
+}
+.container {
+    background-color: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    max-width: 500px;
+    margin: 20px auto;
+}
+h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #eee;
+}
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 600;
+    color: #495057;
+}
+input[type="text"], input[type="number"], input[type="password"], select {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    border: 1px solid #ced4da;
+    border-radius: 6px;
+    box-sizing: border-box;
+}
+button {
+    color: white;
+    padding: 12px 15px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    width: 100%;
+    font-size: 16px;
+    font-weight: 700;
+    transition: background-color 0.3s, transform 0.2s;
+}
+button:hover {
+    transform: translateY(-1px);
+}
+hr {
+    border: 0;
+    border-top: 1px dashed #ced4da;
+    margin: 25px 0;
+}
+p {
+    font-size: 1.05em;
+    line-height: 1.6;
+}
+strong {
+    color: #212529;
+}
+
+/* ========================================= */
+/* 0. INDEX */
+/* ========================================= */
+.index-container h1 {
+    color: #007bff;
+    border-bottom-color: #007bff;
+}
+.index-container a {
+    display: block;
+    background-color: #e9ecef;
+    color: #007bff;
+    text-decoration: none;
+    padding: 15px 20px;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+    font-size: 1.1em;
+    border-left: 5px solid #007bff;
+    margin-bottom: 10px;
+}
+.index-container a:hover {
+    background-color: #d1e7ff;
+    color: #0056b3;
+    border-left-color: #0056b3;
+    box-shadow: 0 4px 8px rgba(0, 123, 255, 0.2);
+}
+.note {
+    margin-top: 30px;
+    padding: 15px;
+    background-color: #fff3cd;
+    border: 1px solid #ffeeba;
+    border-radius: 8px;
+    color: #856404;
+    text-align: center;
+    font-size: 0.9em;
+}
+
+/* ========================================= */
+/* 1. DESCUENTOS (M) */
+/* ========================================= */
+.m-container h2, .m-container strong { color: #007bff; }
+.m-container { border-left: 5px solid #007bff; }
+.m-container button { background-color: #007bff; }
+.m-container button:hover { background-color: #0056b3; }
+.m-result {
+    padding: 15px;
+    border: 1px dashed #007bff60;
+    border-radius: 4px;
+    background-color: #e6f0ff;
+}
+.m-final-price { color: green; font-size: 1.3em; font-weight: bold; }
+
+/* ========================================= */
+/* 2. LICENCIAS (L) */
+/* ========================================= */
+.l-container h2, .l-container strong { color: #28a745; }
+.l-container { border-left: 5px solid #28a745; }
+.l-container button { background-color: #28a745; }
+.l-container button:hover { background-color: #1e7e34; }
+.l-result {
+    padding: 15px;
+    border: 1px dashed #28a74560;
+    border-radius: 4px;
+    background-color: #e9f5e9;
+}
+.l-permission { color: #1e7e34; font-weight: bold; }
+
+/* ========================================= */
+/* 3. CALIFICACIONES (C) */
+/* ========================================= */
+.c-container h2, .c-container strong { color: #ffc107; }
+.c-container { border-left: 5px solid #ffc107; }
+.c-container button { background-color: #ffc107; color: #333; }
+.c-container button:hover { background-color: #e0a800; }
+.c-result {
+    padding: 15px;
+    border: 1px dashed #ffc10760;
+    border-radius: 4px;
+    background-color: #fffbe6;
+}
+.c-letter { color: #cc9900; font-size: 1.6em; font-weight: bold; }
+
+/* ========================================= */
+/* 4. CAJERO AUTOMÁTICO (A) */
+/* ========================================= */
+.a-container h2, .a-container strong { color: #dc3545; }
+.a-container { border-left: 5px solid #dc3545; }
+.a-container button { background-color: #dc3545; }
+.a-container button:hover { background-color: #c82333; }
+.a-result {
+    padding: 20px;
+    border-radius: 6px;
+    font-weight: bold;
+    font-size: 1.1em;
+}
+.a-success { background-color: #d4edda; color: #155724; }
+.a-error { background-color: #f8d7da; color: #721c24; }
+
+/* ========================================= */
+/* 5. SISTEMA DE ACCESO (S) */
+/* ========================================= */
+.s-container h2, .s-container strong { color: #17a2b8; }
+.s-container { border-left: 5px solid #17a2b8; }
+.s-container button { background-color: #17a2b8; }
+.s-container button:hover { background-color: #117a8b; }
+.s-result {
+    padding: 20px;
+    border-radius: 6px;
+    text-align: center;
+    font-weight: bold;
+    font-size: 1.4em;
+}
+/* Clases de color para el resultado del login */
+.s-granted { background-color: #d4edda; color: green; }
+.s-wrong-pass { background-color: #fff3cd; color: orange; }
+.s-not-found { background-color: #f8d7da; color: red; }

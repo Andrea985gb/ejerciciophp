@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Sistema de Acceso</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container s-container">
+        <h2>🔒 Iniciar Sesión</h2>
+        <form action="acceso_proceso.php" method="POST">
+            <label for="usuario">Usuario (Correcto: admin):</label>
+            <input type="text" id="usuario" name="usuario" required>
+
+            <label for="contrasena">Contraseña (Correcta: 12345):</label>
+            <input type="password" id="contrasena" name="contrasena" required>
+
+            <button type="submit">Acceder</button>
+        </form>
+    </div>
+</body>
+</html>
